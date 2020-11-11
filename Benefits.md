@@ -20,10 +20,10 @@ On the [roadmap](roadmap), is a tasks to create DaAPI as a docker image. So afte
 ## A modern API to interact with other systems
 DaAPI is designed in a API first manner. The integrated web appliaction only consumes the API. This approach allows DaAPI to be integrated by other systems seamlessly. Have a look at the  [API](api) documentation.  
 
-DaAPI uses an OpenId based authentication flow. While providing a  simple authentication service to work out of the box, you can hook DaAPI into an existing OpenId authentication system. This is described in more detailed in the article [Authentication with OpenId](authentication-with-openid.md). 
+DaAPI uses an OpenId based authentication flow. While providing a  simple authentication service to work out of the box, you can hook DaAPI into an existing OpenId authentication system. This is described in more detailed in the article [Authentication with OpenId](Authentication-with-openId). 
 
 ## An integrated notification system
->At the current stage, the built-in notification system can only archive one very particular job. However, the next major release, will include more generic actors, more triggers and conditions. To find out more about upcoming features, have a look at the [Roadmap](roadmap.md). 
+>At the current stage, the built-in notification system can only archive one very particular job. However, the next major release, will include more generic actors, more triggers and conditions. To find out more about upcoming features, have a look at the [Roadmap](roadmap). 
 
 DaAPI has intergrate a powerful and cusomtizible notifications systems. Based on certain events, like renew of assigned addresses and conditions, actions like firing a Webhooks or starting of a script, can be triggered. 
 

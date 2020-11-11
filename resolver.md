@@ -2,9 +2,9 @@
 
 Resolvers plays a vital role in the assignment of addresses wihtin DaAPI. Each scope has a resolver with the purpose of determinating if an incoming packet should be handled by this particular scope.
 
-> The final result is not only based on the resolver, but also on the [Scope Hierarchy](scope-hierarchy.md) 
+> The final result is not only based on the resolver, but also on the [Scope Hierarchy](scope-hierarchy) 
 
-A resolver is of a certain type. The available types are described [here](implemented-resolvers.md). Two Scopes can have the same resolver type but different values for the resolver properties. The [client DUID resolver](implemented-resolvers.md#client-duid))l,for instance, has implemented the logic to check if the client identifier option of an incoming packet has the same value as the configured one. Because a DUID should be  - per definition - unique , there can be a lot of DUID resolver instances, each of them with a unique property value. 
+A resolver is of a certain type. The available types are described [here](Existing-Resolvers). Two Scopes can have the same resolver type but different values for the resolver properties. The [client DUID resolver](Existing-Resolvers#client-duid-resolver),for instance, has implemented the logic to check if the client identifier option of an incoming packet has the same value as the configured one. Because a DUID should be  - per definition - unique , there can be a lot of DUID resolver instances, each of them with a unique property value. 
 
 ## Resolver properties
 

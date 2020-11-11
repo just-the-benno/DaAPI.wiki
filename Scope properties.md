@@ -36,7 +36,7 @@ Excluded addresses can be configured, to be not choosen within the address selec
 If the parent Scope excluded addresses that are in the range of the child scopes, this addresses are excluded as well.
 
 ## Delegate Prefixes
-If this option is enabled the scope will not only assign a single address, but also a prefix, if the client is requesting it. Enabling this options, open to possiblity to configure the [prefix delegation](prefix-delegation.md) feature.
+If this option is enabled the scope will not only assign a single address, but also a prefix, if the client is requesting it. Enabling this options, open to possiblity to configure the [prefix delegation](prefix-delegation) feature.
 
 ## Prefix related properties
 
@@ -117,5 +117,5 @@ If a pool or prefix have multiple addresses which are free to use, there are two
 Options are passed into DHCP REPLY (or ADVERTISE) to indicate additional values like DNS or NTP server. Options are inheritance by the parent scope but can either be deleted or set to a different value by the child scope.
 
 ## Resolver
-A resolver needs to be choosen for every Scope. A resolver make the decission if an incoming packet is a match for a scope. Resolvers are explained at [this page](resolver.md). 
+A resolver needs to be choosen for every Scope. A resolver make the decission if an incoming packet is a match for a scope. Resolvers are explained at [this page](resolver). 
 

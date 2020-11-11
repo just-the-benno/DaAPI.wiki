@@ -1,6 +1,6 @@
 # Overview of implemented resolvers
 
-In this section, we are introducing the different resolvers, already implemented in DaAPI. Besides, you can [request](requesting-resolvers.md) or [implement](create-your-own-resolver.md) your resolver.
+In this section, we are introducing the different resolvers, already implemented in DaAPI. Besides, you can [request](Requesting-resolvers) or [implement](Create-your-own-resolver) your resolver.
 
 ## Pseudo resolver
 

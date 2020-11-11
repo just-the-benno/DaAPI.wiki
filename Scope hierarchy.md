@@ -46,7 +46,7 @@ The usage of the first block is labeld with "device networks". This address spac
 
 The second /36 block is split into /56 networks, that are assinged to customers in VLAN **2**. The thrid block is split into /48 network for business customers in VLAN **3** and so on. So, we could end up as displayed in the picture below. 
 
-> Why customers don't only get an address but also a network is explained in the article about [prefix delegation](prefix-delegation.md). 
+> Why customers don't only get an address but also a network is explained in the article about [prefix delegation](prefix-delegation). 
 
 ![the scenario: three core sites with different](images/scope-hierarchy-address-example.png)
 
@@ -72,7 +72,7 @@ Once, a child scope has overriden any parent property, changes of the parent pro
 
 ## The Scope selection processs  
 
-DaAPI uses [Resolvers](resolver.md) to decided what Scope is a match for an incoming packet. The process of deciding the right scope starts with all Scopes at the root level. If a match occure, all child Scopes are tested. If a child as match, its children are tested and so on. 
+DaAPI uses [Resolvers](Resolver) to decided what Scope is a match for an incoming packet. The process of deciding the right scope starts with all Scopes at the root level. If a match occure, all child Scopes are tested. If a child as match, its children are tested and so on. 
 
 DaAPI is looking for the best Scope match by counting the tree depth. The higher the number (the more nested the scope is) the more likely to be choosen. 
 
@@ -92,7 +92,7 @@ The scope tree with resolvers is displayed in the next picture.
 
 ![the scenario: scopes with resolvers](images/scope-hierarchy-resolver-tree.png)
 
-> The [pseudo resolver](implemented-resolvers.md#pseudo) is always a match but unlike others, it doens't increase the depth counter. The pseudo resolver can be used to create this type of hierarchy.
+> The [pseudo resolver](Existing-Resolvers#pseudo-resolver) is always a match but unlike others, it doens't increase the depth counter. The pseudo resolver can be used to create this type of hierarchy.
 
 This configuration has only one Scope at the root level, named "main". Main uses the pseudo resolver. Hence, it is always a match for each incoming packets, but the depth counter is still zero.
 

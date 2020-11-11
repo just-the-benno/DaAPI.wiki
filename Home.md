@@ -31,7 +31,7 @@ An interface is a physical (to be more accurate, the "thing" that can open a soc
     + [Global properties](Global-Scope-properties)
     + [Deep dive into the Scope properties](Scope-properties)
 + [Prefix delegation feature](pprefix-delegation)
-+ [Resolver](resolver.md)
++ [Resolver](Resolver)
     + [Overview of implemented resolvers](Existing-Resolvers)
     + [Create your resolver](Create-your-own-resolver)
     + [Requesting a new resolver](Requesting-resolvers)
