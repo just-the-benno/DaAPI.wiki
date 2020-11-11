@@ -1,3 +1,5 @@
+# Table of Content
+
 + [Benefits of DaAPI](daapi-benefits.md)
 + [Roadmap](roadmap.md)
 + [Scope hierarchy](scope-hierarchy.md)
