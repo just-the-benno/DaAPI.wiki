@@ -1,4 +1,4 @@
-# Table of Content
+# Table of Contents
 
 + [Benefits of DaAPI](Benefits)
 + [Roadmap](Roadmap)
