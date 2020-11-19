@@ -8,7 +8,7 @@ The **pseudo resolver** is used to build *abstract* Scope. Such a Scope is an el
 ## Relay agent resolver
 The **relay agent resolver** examines the source address of an incoming packet. If this address has the same value as the value configured for this resolver, the packet is considered a match, otherwise not. 
 
-This resolver can be used if there is no need to distinguish between different customer or customer access port, and only one relay agent is deployed per subnet. 
+This resolver can be used if there is no need to distinguish between different customer or customer access ports, and only one relay agent is deployed per subnet. 
 
 ## Relay agent subnet resolver
 The **relay agent subnet resolver** examines the source address of an incoming packet. If this address is within the subnet configured for this resolver, the packet is considered a match, otherwise not.
@@ -32,7 +32,7 @@ This resolver can be used if a single device should always receive the same addr
 ## Remote identifier enterprise number resolver
 The ***Remote identifier enterprise number resolver* examines the [remote identifier option](https://tools.ietf.org/html/rfc4649) of an incoming relayed message. If the enterprise number in this option has the same value as the one configured for this scope, the packet is a match. 
 
-This resolver can be used if there is no need to distinguish between different customer or customer access port. But there are relay agents from various vendors in use.
+This resolver can be used if there is no need to distinguish between different customer or customer access ports. But there are relay agents from various vendors in use.
 
 ## Milegate resolver
 The **Milegate resolver** is a vendor-specific resolver. It can be used if [Milegate](https://www.dzsi.de/en/optical_msan) devices are used for fiber access. 
